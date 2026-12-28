@@ -10,6 +10,7 @@ class Player extends Model
 {
     protected $fillable = [
         'user_id',
+        'guest_token',
         'username',
         'avatar',
         'level',

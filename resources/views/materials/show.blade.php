@@ -35,7 +35,7 @@ footer{text-align:center;padding:30px;color:#74839e;font-size:12px}
 </nav>
 </header>
 <main>
-<a class="back" href="{{ route('areas.show', $material->area->slug) }}">← Kembali ke {{ $material->area->name }}</a>
+<a class="back" href="{{ route('areas.show', $material->area->slug) }}">â† Kembali ke {{ $material->area->name }}</a>
 <article class="content">
 <div class="eyebrow">LEARNING MATERIAL</div>
 <h1>{{ $material->title }}</h1>
@@ -47,12 +47,15 @@ footer{text-align:center;padding:30px;color:#74839e;font-size:12px}
 <p class="empty-content">Konten materi ini belum tersedia. Silakan kembali lagi nanti.</p>
 @endif
 </div>
+<div style="margin-top:25px">
+<a class="btn" href="{{ route('quiz.show', $material->slug) }}">MULAI QUIZ</a>
+</div>
 <div class="bottom">
 <a class="btn secondary" href="{{ route('areas.show', $material->area->slug) }}">KEMBALI</a>
-<a class="btn" href="{{ route('areas.index') }}">LIHAT AREA LAIN →</a>
+<a class="btn" href="{{ route('areas.index') }}">LIHAT AREA LAIN â†’</a>
 </div>
 </article>
 </main>
-<footer>BITWORLD · Learn, Play, and Level Up</footer>
+<footer>BITWORLD Â· Learn, Play, and Level Up</footer>
 </body>
 </html>
