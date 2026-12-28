@@ -250,6 +250,7 @@ canvas {
         <p id="modalDescription"></p>
         <p>Selamat datang di wilayah petualanganmu!</p>
         <p>🚧 Konten pembelajaran wilayah ini akan kita bangun selanjutnya.</p>
+        <button id="visitAreaButton">MASUK KE AREA →</button>
         <button id="backButton">KEMBALI KE WORLD MAP</button>
     </div>
 </div>
@@ -278,50 +279,7 @@ const keys = {};
 let activeWorld = null;
 let nearbyBuilding = null;
 
-const buildings = [
-    {
-        name: "Math Town",
-        emoji: "🏘️",
-        x: 350, y: 250,
-        color: "#e6a35c",
-        description: "Jelajahi angka, logika, matematika, dan pecahkan berbagai teka-teki."
-    },
-    {
-        name: "Science Lab",
-        emoji: "🧪",
-        x: 850, y: 250,
-        color: "#72c9e8",
-        description: "Temukan rahasia sains melalui eksperimen dan tantangan."
-    },
-    {
-        name: "Code Academy",
-        emoji: "💻",
-        x: 1350, y: 250,
-        color: "#9b8be8",
-        description: "Pelajari pemrograman, algoritma, dan logika komputer."
-    },
-    {
-        name: "History Museum",
-        emoji: "🏛️",
-        x: 350, y: 850,
-        color: "#d5a46c",
-        description: "Jelajahi sejarah dan temukan cerita dari masa lalu."
-    },
-    {
-        name: "Language Village",
-        emoji: "📚",
-        x: 850, y: 850,
-        color: "#e98eae",
-        description: "Belajar bahasa dan tingkatkan kemampuan komunikasi."
-    },
-    {
-        name: "Creative Studio",
-        emoji: "🎨",
-        x: 1350, y: 850,
-        color: "#70c76b",
-        description: "Kembangkan kreativitas melalui aktivitas menarik."
-    }
-];
+const buildings = @js($buildings);
 
 const trees = [];
 
